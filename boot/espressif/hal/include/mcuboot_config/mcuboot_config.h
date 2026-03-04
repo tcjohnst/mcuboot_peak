@@ -133,7 +133,7 @@
 
 /* Default maximum number of flash sectors per image slot; change
  * as desirable. */
-#define MCUBOOT_MAX_IMG_SECTORS 512
+#define MCUBOOT_MAX_IMG_SECTORS 1024
 
 /* Default number of separately updateable images; change in case of
  * multiple images. */
